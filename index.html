@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELITE LED SIGNAGE</title>
+    <meta name="description" content="Premium LED boards, neon signs, acrylic boards and LED repairs in Chennai.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <a class="logo" href="#home">👑 ELITE LED SIGNAGE</a>
+
+    <button class="menu" type="button">☰</button>
+
+    <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Projects</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO</p>
+
+        <h1>ELITE LED<br>
+        <span>SIGNAGE</span></h1>
+
+        <p>Premium LED Boards | Neon Signs | Acrylic Boards</p>
+
+        <a href="#services" class="btn">Our Services</a>
+        <a href="#contact" class="btn outline">Contact Us</a>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <h2>ABOUT <span>US</span></h2>
+
+    <p class="description">
+        Welcome to ELITE LED SIGNAGE.
+        We provide creative and professional signage
+        solutions for businesses.
+
+        Quality workmanship and affordable prices
+        are our priority.
+    </p>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="dark-section" id="services">
+    <h2>OUR <span>SERVICES</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="service-icon">💡</div>
+            <h3>LED Board Signage</h3>
+            <p>Attractive illuminated business boards.</p>
+        </div>
+
+        <div class="card">
+            <div class="service-icon">✨</div>
+            <h3>Neon Boards</h3>
+            <p>Creative neon signs for your business.</p>
+        </div>
+
+        <div class="card">
+            <div class="service-icon">🏢</div>
+            <h3>Acrylic Boards</h3>
+            <p>Premium acrylic signage solutions.</p>
+        </div>
+
+        <div class="card">
+            <div class="service-icon">🔧</div>
+            <h3>LED Repairs</h3>
+            <p>LED board repair and maintenance.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECT GALLERY -->
+<section id="gallery">
+    <h2>OUR <span>PROJECTS</span></h2>
+    <p class="description">Explore our signage projects.</p>
+
+    <div class="gallery" id="projectGallery"></div>
+</section>
+
+<!-- CUSTOMER REVIEWS -->
+<section class="dark-section" id="reviews">
+    <h2>CUSTOMER <span>REVIEWS</span></h2>
+
+    <div class="cards">
+        <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Excellent signage work and professional service.</p>
+            <h3>Customer Review</h3>
+        </div>
+
+        <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Good quality and attractive board design.</p>
+            <h3>Customer Review</h3>
+        </div>
+    </div>
+
+    <p class="description">
+        Replace these sample reviews with genuine customer feedback.
+    </p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+    <h2>CONTACT <span>US</span></h2>
+
+    <div class="contact-info">
+        <p>📍 No.396, 7th Street, Shastri Nagar,
+        Vyasarpadi, Chennai 600039</p>
+
+        <p>📞 8072557721</p>
+        <p>✉ elumalaiisha@gmail.com</p>
+        <p>Affordable Price | Quality Service</p>
+    </div>
+
+    <form id="enquiryForm">
+        <input id="customerName"
+        type="text" placeholder="Your Name" required>
+
+        <input id="customerPhone"
+        type="tel" placeholder="Your Phone Number" required>
+
+        <select id="service" required>
+            <option value="">Select Service</option>
+            <option>LED Board Signage</option>
+            <option>Neon Board</option>
+            <option>Acrylic Board</option>
+            <option>LED Board Repair</option>
+        </select>
+
+        <textarea id="message"
+        placeholder="Your Requirements" required></textarea>
+
+        <button type="submit" class="btn">
+            Send WhatsApp Enquiry
+        </button>
+    </form>
+</section>
+
+<footer>
+    <h3>👑 ELITE LED SIGNAGE</h3>
+    <p>Illuminate Your Brand. Elevate Your Business.</p>
+    <p>© 2026 ELITE LED SIGNAGE. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/918072557721"
+target="_blank">WhatsApp</a>
+
+<script src="script.js"></script>
+
+  
+<!-- ELITE LED SIGNAGE ADMIN PANEL -->
+
+<section id="adminPanel">
+  <h2>Admin Login</h2>
+
+  <input
+    type="password"
+    id="adminPassword"
+    placeholder="Enter Admin Password"
+  >
+
+  <button onclick="loginAdmin()">Login</button>
+
+  <div id="adminTools" style="display:none;">
+    <h3>Upload Project Photo</h3>
+
+    <input type="file" id="photoFile" accept="image/*">
+
+    <input
+      type="text"
+      id="photoName"
+      placeholder="Enter photo name"
+    >
+
+    <button onclick="addPhoto()">Add Photo</button>
+
+    <button onclick="logoutAdmin()">Logout</button>
+
+    <div id="adminPhotos"></div>
+  </div>
+</section>
+</body>
+</html>
+
+</body>
+</html>
